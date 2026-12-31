@@ -114,6 +114,7 @@ Projects focused on verifiable trust for agent systems.
 - [codegeist-audit-qa](https://github.com/summersalt827/codegeist-audit-qa) — Audit-grade knowledge Q&A for Confluence with teamwork-graph context.
 - [hireable-agents](https://github.com/summersalt827/hireable-agents) — Evidence-cited trust & readiness checker for agentic websites: 11 checks, runs in-browser.
 - [HumanLayer](https://github.com/humanlayer/humanlayer) — Human-approval gates for high-stakes agent actions.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) — Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.
 
 ## Methodologies
 
